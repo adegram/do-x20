@@ -6,7 +6,7 @@ A development workspace for the **Exness HFT Forex Bot** and its supporting rese
 
 ## Where the MT4 program is located on this Mac
 
-The project's MT4 Expert Advisor source files are located at:
+The project's MT4 Expert Advisor source files can located at:
 
 ```text
 /Users/user1/Downloads/do-x20/Exness-HFT-Forex-Bot/mql4/Experts
